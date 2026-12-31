@@ -1,2 +1,7 @@
 # MakeOrDo
-Make up
+Make up try-on site.
+
+## Run
+
+    npm install
+    npm run dev
